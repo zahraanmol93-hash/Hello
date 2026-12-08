@@ -1,8 +1,3 @@
-second-branch
-# Hello Earth
-Change greeting to Earth
-
 # Hello
-
-This is my test branch.
- main
+This is my first Git project.
+Hello World and Earth.
